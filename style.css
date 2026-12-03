@@ -54,6 +54,16 @@ button:hover {
   background: #f8961e;
 }
 
+footer {
+  margin-top: 30px;
+  padding: 15px;
+  border-top: 2px solid #f9c74f;
+  color: #f9c74f;
+  font-size: 16px;
+  font-weight: bold;
+  letter-spacing: 2px;
+}
+
 .controles p {
   font-size: 14px;
   color: #aaa;
