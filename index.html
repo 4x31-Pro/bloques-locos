@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bloques Locos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Bloques Locos</h1>
+
+  <div class="juego">
+    <!-- Aquí se dibuja el tablero -->
+    <canvas id="tablero" width="300" height="600"></canvas>
+
+    <div class="panel">
+      <h2>Siguiente</h2>
+      <canvas id="siguiente" width="120" height="120"></canvas>
+
+      <p>Puntos: <span id="puntos">0</span></p>
+      <p>Líneas: <span id="lineas">0</span></p>
+      <p>Nivel: <span id="nivel">1</span></p>
+
+      <button id="boton">Jugar</button>
+
+      <div class="controles">
+        <p>⬅️ ➡️ Mover</p>
+        <p>⬆️ Girar</p>
+        <p>⬇️ Bajar rápido</p>
+        <p>Espacio: Caída total</p>
+        <p>P: Pausa</p>
+      </div>
+    </div>
+  </div>
+
+  <script src="game.js"></script>
+</body>
+</html>
